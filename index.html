@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/src/style.css">
+    <title>css-beadando</title>
+  </head>
+  <body>
+    <nav>
+      <div class="logo">MiniShop</div>
+      <ul>
+        <li><a href="#termekek">Termékek</a></li>
+        <li><a href="#gyik">GYIK</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section id="termekek">
+        <h2>Kiemelt termékek</h2>
+
+        <div class="product-grid">
+          <div class="product-card">
+            <h3>Vezeték nélküli fejhallgató</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam accumsan mi vel hendrerit vehicula.</p>
+            <p class="price">12 990 Ft</p>
+          </div>
+
+          <div class="product-card">
+            <h3>Okosóra</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam accumsan mi vel hendrerit vehicula.</p>
+            <p class="price">18 490 Ft</p>
+          </div>
+
+          <div class="product-card">
+            <h3>Bluetooth hangszóró</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam accumsan mi vel hendrerit vehicula.</p>
+            <p class="price">9 990 Ft</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="gyik">
+        <h2>Gyakori kérdések</h2>
+
+        <div class="accordion">
+          <button class="accordion-button" type="button" aria-expanded="false">
+            Mennyi a szállítási idő?
+          </button>
+          <div class="accordion-content">
+            <p>A rendeléseket általában 2-4 munkanapon belül kézbesítjük.</p>
+          </div>
+        </div>
+
+        <div class="accordion">
+          <button class="accordion-button" type="button" aria-expanded="false">
+            Van utánvétes fizetés?
+          </button>
+          <div class="accordion-content">
+            <p>Igen, bankkártyás és utánvétes fizetés is elérhető.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
